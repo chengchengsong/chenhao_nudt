@@ -1,5 +1,45 @@
 [
   {
+    "title": "HiMambaMap: A Hilbert-Scanning Mamba Diffusion Network for Online Map Generation from Remote Sensing Imagery",
+    "authors": ["Xinjing Zhangyu", "Jilong Tian", "Hao Chen", "Shitian He"],
+    "year": 2026,
+    "venue": "Remote Sensing",
+    "short": "Remote Sens.",
+    "details": "18(21), 3852",
+    "doi": "10.3390/rs18213852",
+    "type": "journal"
+  },
+  {
+    "title": "A coarse-to-fine framework of cross-view geo-localization for restricted field of view ground imagery using orientation prediction and variable pixel-position embedding",
+    "authors": ["Hao Chen", "Jiangshan Li", "Wenhui Zhang", "Zhinong Zhong", "Luo Chen", "Ning Jing"],
+    "year": 2026,
+    "venue": "Geo-spatial Information Science",
+    "short": "GSIS",
+    "details": "",
+    "doi": "10.1080/10095020.2026.2739192",
+    "type": "journal"
+  },
+  {
+    "title": "TOTMSeg: A Texture-Aware Octree-Based Transformer-Mamba Framework for Large-Scale Urban Mesh Semantic Segmentation",
+    "authors": ["Ruiming Zhang", "Mengyu Ma", "Chun Du", "Jun Li", "Hao Chen", "Shitian He"],
+    "year": 2026,
+    "venue": "Remote Sensing",
+    "short": "Remote Sens.",
+    "details": "18(18), 3198",
+    "doi": "10.3390/rs18183198",
+    "type": "journal"
+  },
+  {
+    "title": "RS-MapGen: A Robust Remote Sensing Imagery to Online Map Generator via Adversarial Learning with State Noise and Semantic Guidance",
+    "authors": ["Jilong Tian", "Fei Yang", "Hao Chen", "Shuang Peng"],
+    "year": 2026,
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "short": "IGARSS",
+    "details": "",
+    "doi": "10.1109/IGARSS60577.2026.11730441",
+    "type": "conference"
+  },
+  {
     "title": "From scene to object: Cross-view object geo-localization via cross-task knowledge transfer learning",
     "authors": ["Jiangshan Li", "Jun Li", "Luo Chen", "Nan Wu", "Hao Chen"],
     "year": 2026,
@@ -17,7 +57,9 @@
     "short": "IEEE TGRS",
     "details": "64, 1–18",
     "doi": "10.1109/TGRS.2026.3662515",
-    "type": "journal"
+    "type": "journal",
+    "selected": 3,
+    "corresponding": true
   },
   {
     "title": "Semi-MeshSeg: A semi-supervised semantic segmentation network for large-scale urban textured meshes using all pseudo-labels",
@@ -27,7 +69,9 @@
     "short": "JAG",
     "details": "142, 104674",
     "doi": "10.1016/j.jag.2025.104674",
-    "type": "journal"
+    "type": "journal",
+    "selected": 4,
+    "corresponding": true
   },
   {
     "title": "Evaluating and enhancing spatial cognition abilities of large language models",
@@ -37,6 +81,16 @@
     "short": "IJGIS",
     "details": "39(9), 2009–2044",
     "doi": "10.1080/13658816.2025.2490701",
+    "type": "journal"
+  },
+  {
+    "title": "EasySeg: An Error-Aware Domain Adaptation Framework for Remote Sensing Imagery Semantic Segmentation via Interactive Learning and Active Learning",
+    "authors": ["Liangzhe Yang", "Hao Chen", "Anran Yang", "Jun Li"],
+    "year": 2024,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "short": "IEEE TGRS",
+    "details": "62, 1–18",
+    "doi": "10.1109/TGRS.2024.3399260",
     "type": "journal"
   },
   {
@@ -60,6 +114,16 @@
     "type": "conference"
   },
   {
+    "title": "SemiBuildingChange: A Semi-Supervised High-Resolution Remote Sensing Image Building Change Detection Method With a Pseudo Bitemporal Data Generator",
+    "authors": ["Chengzhe Sun", "Hao Chen", "Chun Du", "Ning Jing"],
+    "year": 2023,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "short": "IEEE TGRS",
+    "details": "61, 1–19",
+    "doi": "10.1109/TGRS.2023.3321637",
+    "type": "journal"
+  },
+  {
     "title": "SemiRoadExNet: A semi-supervised network for road extraction from remote sensing imagery via adversarial learning",
     "authors": ["Hao Chen", "Zhenghong Li", "Jiangjiang Wu", "Wei Xiong", "Chun Du"],
     "year": 2023,
@@ -67,7 +131,8 @@
     "short": "ISPRS JPRS",
     "details": "198, 169–183",
     "doi": "10.1016/j.isprsjprs.2023.03.012",
-    "type": "journal"
+    "type": "journal",
+    "selected": 1
   },
   {
     "title": "SegMind: Semisupervised Remote Sensing Image Semantic Segmentation With Masked Image Modeling and Contrastive Learning Method",
@@ -77,6 +142,17 @@
     "short": "IEEE TGRS",
     "details": "61, 1–17",
     "doi": "10.1109/TGRS.2023.3321041",
+    "type": "journal",
+    "corresponding": true
+  },
+  {
+    "title": "Semi-MapGen: Translation of Remote Sensing Image Into Map via Semisupervised Adversarial Learning",
+    "authors": ["Jieqiong Song", "Hao Chen", "Chun Du", "Jun Li"],
+    "year": 2023,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "short": "IEEE TGRS",
+    "details": "61, 1–19",
+    "doi": "10.1109/TGRS.2023.3263897",
     "type": "journal"
   },
   {
@@ -87,6 +163,7 @@
     "short": "IEEE TKDE",
     "details": "34(5), 2254–2267",
     "doi": "10.1109/TKDE.2020.3014166",
-    "type": "journal"
+    "type": "journal",
+    "selected": 2
   }
 ]

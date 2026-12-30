@@ -91,7 +91,13 @@ h3{color:var(--ink);font-weight:650;font-size:1.21rem;line-height:1.47}
 #papers{padding-top:6px}
 .paper,.book-list article{display:grid;grid-template-columns:73px auto;align-items:start;gap:22px;padding:22px 0;line-height:1.55}
 .paper+.paper,.book-list article+article{border-top:1px solid #e3ebf4}
-.year{background:#edf5ff;font-weight:650;color:#185999;line-height:1.4;font-size:1rem;border-radius:5px;padding:5px 10px;text-align:center;font-variant-numeric:tabular-nums}
+.paper{grid-template-columns:116px minmax(0,1fr)}
+.paper-meta{display:flex;flex-direction:column;align-items:center;gap:5px;padding-top:1px}
+.venue-short{display:inline-block;background:#edf5ff;color:#154f91;border-radius:5px;padding:5px 9px;text-align:center;font-size:.925rem;font-weight:650;line-height:1.36}
+.year{font-size:.9375rem;color:var(--dim);font-variant-numeric:tabular-nums}
+.author-role{font-size:.885rem;color:#536880;padding-left:15px;border-left:1px solid #cbd8e7}
+#other-papers{font-size:1.12rem;border-top:1px solid var(--line);margin-top:10px;padding-top:24px}
+.paper .pub-tools{flex-wrap:wrap;row-gap:6px}
 .paper h3,.book-list h3{font-size:1.15rem;font-weight:600;line-height:1.45;color:#143864}
 .paper h3 a:hover,.book-list a:hover,.pub-tools a:hover,.pub-tools button:hover,footer a:hover{text-decoration:underline;text-underline-offset:3px;color:#0f64b0}
 .paper p,.book-list p{font-size:1rem;margin-top:5px;color:#44576f}
@@ -127,6 +133,88 @@ textarea{display:block;background:#f6f9fd;resize:vertical;width:100%;border-radi
 .dialog-actions{justify-content:flex-end;gap:10px;margin-top:18px}
 #copy{background:var(--blue);color:white}
 body:has(dialog[open]){overflow:hidden}
+
+/* Biography and dated research updates */
+.overview{display:grid;grid-template-columns:1.06fr 1fr;gap:clamp(38px,5.2vw,76px)}
+.overview .bio{line-height:1.85;font-size:1.032rem;letter-spacing:.008em}
+.overview .bio p+p{margin-top:9px}
+html[lang="en"] .overview .bio{line-height:1.65;font-size:1rem}
+.lab{display:inline-flex;align-items:baseline;gap:8px;line-height:1.55;font-size:.95rem;color:var(--blue);margin-top:13px}
+.lab .icon{align-self:flex-start;margin-top:3px}
+.lab:hover,#all-news:hover,#clear:hover{text-decoration:underline;text-underline-offset:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:20px 0 0;border-top:1px solid var(--line);padding-top:18px}
+.stats div{display:flex;flex-direction:column-reverse;align-items:center;justify-content:end;gap:6px}
+.stats div+div{border-left:1px solid var(--line)}
+.stats dd{margin:0;font:600 1.9rem/1 Georgia,serif;color:#155399;font-variant-numeric:lining-nums}
+.stats dt{font-size:.916rem;line-height:1.4;color:#51657c;text-align:center}
+.stats sup{font:500 .65em/1 "Segoe UI",sans-serif;margin-left:2px;vertical-align:top}
+#news{display:flex;flex-direction:column;min-width:0}
+#all-news,#clear{display:inline-flex;align-items:center;gap:6px;color:var(--blue);font-size:.927rem;font-weight:500}
+.news-list{padding:0;margin:0;list-style:none}
+#news>.news-list{display:grid;grid-template-rows:repeat(4,auto);flex:1;margin-top:7px}
+.news-list li{position:relative;--date:4.7rem}
+html[lang="en"] .news-list li{--date:5.4rem}
+.news-list a{display:grid;grid-template-columns:var(--date) 1fr;gap:28px;padding:13px 0;font-size:1.01rem;line-height:1.55;color:#1d3756}
+.news-list time{font-size:.925rem;line-height:1.7;color:#45678f;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.news-list li::before,.news-list li::after{content:"";position:absolute;pointer-events:none;left:calc(var(--date) + 9px)}
+.news-list li::before{top:25px;bottom:-25px;border-left:1px solid #cddfed}
+.news-list li:last-child::before{display:none}
+.news-list li::after{background:white;width:6px;height:6px;top:20px;border-radius:50%;border:2px solid #6698d1;transform:translateX(-4.5px);box-shadow:0 0 0 4px white}
+.news-list li:first-child::after,.news-list li:hover::after{background:#1465bc;border-color:#1465bc;box-shadow:0 0 0 4px #e5f0ff}
+.news-list a:hover{color:#005bbb}
+.news-list small{display:block;color:#5c7188;font-size:.88rem;line-height:1.45;margin-top:4px}
+.news-summary{font-weight:550}
+.news-summary small{font-weight:400}
+html[lang="en"] .news-summary{font-weight:600}
+#archive{max-height:82vh;max-height:82dvh;max-width:min(690px,92vw);padding:0 28px 16px;overscroll-behavior:contain}
+#archive .dialog-head{position:sticky;top:0;background:white;z-index:1;padding:20px 0 15px;border-bottom:1px solid var(--line);margin-bottom:10px}
+#archive .close{color:var(--ink)}
+#archive .news-list a{padding-block:12px}
+.overview+#research{margin-top:36px}
+.filters{display:flex;align-items:center;gap:10px}
+.filters input{box-sizing:border-box;width:217px;border:1px solid #cddaea;padding:6px 10px 6px 35px;color:#253f61;font-size:.938rem;line-height:1.6;border-radius:6px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2359728e' stroke-width='2'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15L21 21'/%3E%3C/svg%3E") no-repeat 10px center/17px}
+.filters input::placeholder{color:#61758b}
+#no-results{padding:25px 0 0;color:var(--dim)}
+#no-results button{margin-left:5px}
+@media(max-width:1010px){
+ .overview{gap:32px}
+ .news-list a{gap:23px}
+ .news-list li{--date:4rem}
+}
+@media(max-width:900px){
+ .overview{grid-template-columns:1fr;gap:36px}
+ #news>.news-list{margin-top:4px}
+ #news .news-list li:last-child a{padding-bottom:0}
+ .news-list a{gap:28px}
+ .news-list li{--date:4.65rem}
+ #publications .section-head{flex-wrap:wrap}
+}
+@media(max-width:640px){
+ .overview{gap:29px}
+ .overview .bio{font-size:1rem;line-height:1.85}
+ .stats{margin-top:16px;padding-top:16px}
+ .stats dd{font-size:1.55rem}
+ .stats dt{font-size:.8375rem}
+ .lab{font-size:.92rem}
+ .news-list a{padding:12px 0;font-size:.97rem}
+ .news-list li{--date:3.7rem}
+ html[lang="en"] .news-list li{--date:4.25rem}
+ .news-list time{font-size:.844rem}
+ .news-list small{font-size:.838rem}
+ .news-list a{gap:23px}
+ .news-list li::before,.news-list li::after{left:calc(var(--date) + 5px)}
+ #archive{padding:0 16px 14px}
+ .filters{width:100%;gap:8px}
+ .filters input{flex:1;min-width:0;width:auto}
+ .filters :is(input,select){font-size:1rem}
+ #publications .section-head{align-items:flex-start;flex-direction:column}
+}
+@media print{
+ .overview{display:block}
+ .overview #news{margin-top:28px}
+ .news-list li{break-inside:avoid}
+ #all-news{display:none}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:1180px){
  :root{--gap:5vw}
@@ -179,7 +267,9 @@ body:has(dialog[open]){overflow:hidden}
  .content{padding-block:32px 46px}
  .content>section+section,.content>section.ruled{margin-top:32px}
  .ruled{padding-top:26px}
- .paper,.book-list article{gap:15px;grid-template-columns:57px auto}
+ .book-list article{gap:15px;grid-template-columns:57px auto}
+ .paper{grid-template-columns:100px minmax(0,1fr);gap:15px}
+ .venue-short{font-size:.875rem;padding-inline:6px}
  .year{font-size:.93rem;padding:4px 6px}
 }
 @media(max-width:560px){
@@ -223,7 +313,10 @@ body:has(dialog[open]){overflow:hidden}
  .section-head h2 span{display:none}
  .filters select{font-size:.888rem}
  .paper{display:block;padding:19px 0}
- .year{display:inline-block;line-height:1.25;padding:4px 8px;margin-bottom:8px}
+ .paper-meta{flex-direction:row;gap:12px;margin-bottom:9px}
+ .year{font-size:.9rem}
+ .author-role{padding-left:10px}
+ .paper .pub-tools{column-gap:13px}
  .paper h3,.book-list h3{font-size:1.06rem}
  .pub-tools{gap:22px}
  .pub-tools a,.pub-tools button{min-height:31px}

@@ -12,6 +12,11 @@
   const more = $('#more');
   const year = $('#year');
   const params = new URLSearchParams(location.search);
+  const query = $('#query');
+  const searchable = papers.map(paper => [paper.dataset.short, paper.querySelector('h3').textContent,
+    paper.querySelector('p').textContent, paper.querySelector('.source').textContent,
+    paper.querySelector('.pub-tools a').href].join(' ').toLowerCase());
+  query.value = params.get('q') || '';
   let expanded = params.get('show') === 'all';
   if (papers.some(p => p.dataset.year === params.get('year'))) year.value = params.get('year');
   const setMenu = isOpen => {
@@ -36,6 +41,7 @@
   function updateLink() {
     const state = new URLSearchParams();
     if (year.value !== 'all') state.set('year', year.value);
+    if (query.value.trim()) state.set('q', query.value.trim());
     if (expanded) state.set('show','all');
     langLink.href = langPage + (state.size ? '?' + state : '') + (active && active !== '#home' ? active : '');
   }
@@ -61,22 +67,35 @@
   window.addEventListener('scroll',scheduleHighlight,{passive:true});
   window.addEventListener('resize',scheduleHighlight);
   window.addEventListener('pageshow',highlight);
-  const limit = 4;
+  const otherHeading = $('#other-papers');
   function displayPapers() {
     const all = year.value === 'all';
+    const words = query.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const filtered = !all || words.length > 0;
     let count = 0;
     papers.forEach((paper, i) => {
-      paper.hidden = all ? !expanded && i >= limit : year.value !== paper.dataset.year;
+      const matches = (all || year.value === paper.dataset.year) && words.every(w => searchable[i].includes(w));
+      paper.hidden = !matches || (!filtered && !expanded && !paper.dataset.featured);
       if (!paper.hidden) count++;
     });
-    more.hidden = !all || papers.length <= limit;
+    $('#no-results').hidden = count > 0;
+    if (otherHeading) otherHeading.hidden = filtered || !expanded;
+    more.hidden = filtered || !otherHeading;
     more.setAttribute('aria-expanded', String(expanded));
-    more.querySelector('span').textContent = expanded ? t('收起论文','Show fewer papers') : t('查看全部 '+papers.length+' 篇代表论文','Show all '+papers.length+' papers');
+    more.querySelector('span').textContent = expanded ? t('仅看代表论文','Show selected papers only') : t('查看更多论文','Show more publications');
     $('#count').textContent = t('当前显示 '+count+' 篇论文',count+' papers shown');
     updateLink();
     scheduleHighlight();
   }
   $('.filters').hidden = false;
+  query.addEventListener('input', () => {expanded=false; displayPapers()});
+  $('#clear').addEventListener('click', () => {
+    year.value = 'all';
+    query.value = '';
+    expanded = false;
+    displayPapers();
+    query.focus();
+  });
   year.addEventListener('change', () => {expanded=false; displayPapers()});
   more.addEventListener('click', () => {
     expanded = !expanded;
@@ -87,14 +106,28 @@
     }
   });
   displayPapers();
-  const modal = $('dialog');
+  const archive = $('#archive');
+  const newsButton = $('#all-news');
+  newsButton.hidden = false;
+  newsButton.addEventListener('click', () => {
+    archive.showModal();
+    archive.scrollTop = 0;
+  });
+  document.querySelectorAll('dialog').forEach(dialog => {
+    dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', e => {
+      const box = dialog.getBoundingClientRect();
+      if (e.target === dialog && (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom)) dialog.close();
+    });
+  });
+  const modal = $('#citation');
   const text = $('#bibtex');
   const copyLabel = $('#copy span');
   const download = $('#download');
   document.querySelectorAll('.cite').forEach(button => {
     button.hidden = false;
     button.addEventListener('click', () => {
-      const bib = button.nextElementSibling.content.textContent;
+      const bib = button.parentElement.querySelector('template').content.textContent;
       text.value = bib;
       download.download = bib.match(/\{([^,]+),/)[1]+'.bib';
       download.href = URL.createObjectURL(new Blob([bib+'\n'],{type:'application/x-bibtex;charset=utf-8'}));
@@ -102,12 +135,8 @@
       modal.showModal();
     });
   });
-  $('.close').addEventListener('click', () => modal.close());
   modal.addEventListener('close', () => URL.revokeObjectURL(download.href));
-  modal.addEventListener('click',e => {
-    const box = modal.getBoundingClientRect();
-    if (e.target === modal && (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom)) modal.close();
-  });
+
   $('#copy').addEventListener('click',async () => {
     let ok = false;
     try {await navigator.clipboard.writeText(text.value);ok = true;}

@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-11",
+    "doi": "10.3390/rs18213852",
+    "zh": "HiMambaMap 从遥感影像生成在线地图",
+    "en": "HiMambaMap generates online maps from remote sensing imagery"
+  },
+  {
+    "date": "2026-10",
+    "doi": "10.1080/10095020.2026.2739192",
+    "zh": "利用有限视野的地面图像实现跨视角定位",
+    "en": "Cross-view localization from a narrow field of view"
+  },
+  {
+    "date": "2026-09",
+    "doi": "10.3390/rs18183198",
+    "zh": "TOTMSeg 利用纹理信息分割城市三维网格",
+    "en": "TOTMSeg uses texture to segment 3D city meshes"
+  },
+  {
+    "date": "2026-08",
+    "doi": "10.1109/IGARSS60577.2026.11730441",
+    "zh": "RS-MapGen 用语义信息引导遥感影像制图",
+    "en": "Semantic guidance for map generation with RS-MapGen"
+  },
+  {
+    "date": "2026-07",
+    "doi": "10.1016/j.knosys.2026.116682",
+    "zh": "从场景到目标，跨任务迁移学习用于地理定位",
+    "en": "Transferring scene-level knowledge to locate individual objects"
+  },
+  {
+    "date": "2026-03",
+    "doi": "10.1109/JSTARS.2026.3677099",
+    "venue": "IEEE JSTARS",
+    "zh": "SAM4RoadEx 借助点提示提取遮挡区域的道路",
+    "en": "SAM4RoadEx uses point prompts to trace occluded roads"
+  },
+  {
+    "date": "2026-02",
+    "doi": "10.1109/TGRS.2026.3662515",
+    "zh": "PSP-MapDiff 将渐进式语义先验引入扩散制图",
+    "en": "Progressive semantic priors for map generation with PSP-MapDiff"
+  },
+  {
+    "date": "2025-06",
+    "doi": "10.1016/j.jag.2025.104674",
+    "zh": "城市三维网格半监督分割研究 Semi-MeshSeg 在线发表",
+    "en": "Semi-MeshSeg learns to label urban meshes with limited supervision"
+  },
+  {
+    "date": "2024-10",
+    "doi": "10.1007/978-981-97-7170-7",
+    "venue": "Springer",
+    "zh": "合著《高性能地理信息系统：架构与技术》英文版出版",
+    "en": "High Performance Geographic Information System published"
+  },
+  {
+    "date": "2023-09",
+    "doi": "10.1007/978-981-99-3565-9",
+    "venue": "Springer",
+    "zh": "英文专著《对地观测卫星任务规划与调度技术》出版",
+    "en": "Earth Observation Satellites: Task Planning and Scheduling published"
+  }
+]
