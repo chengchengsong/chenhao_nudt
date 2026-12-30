@@ -1,0 +1,7 @@
+sources/
+out/
+*.log
+Thumbs.db
+.DS_Store
+
+/照片.jpg

@@ -1,0 +1,92 @@
+[
+  {
+    "title": "From scene to object: Cross-view object geo-localization via cross-task knowledge transfer learning",
+    "authors": ["Jiangshan Li", "Jun Li", "Luo Chen", "Nan Wu", "Hao Chen"],
+    "year": 2026,
+    "venue": "Knowledge-Based Systems",
+    "short": "KBS",
+    "details": "351, 116682",
+    "doi": "10.1016/j.knosys.2026.116682",
+    "type": "journal"
+  },
+  {
+    "title": "PSP-MapDiff: Progressively Semantic Prior Information-Guided Online Map Generation From Remote Sensing Imagery via Diffusion Model",
+    "authors": ["Jilong Tian", "Peiqin Li", "Mengyu Ma", "Hao Chen"],
+    "year": 2026,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "short": "IEEE TGRS",
+    "details": "64, 1–18",
+    "doi": "10.1109/TGRS.2026.3662515",
+    "type": "journal"
+  },
+  {
+    "title": "Semi-MeshSeg: A semi-supervised semantic segmentation network for large-scale urban textured meshes using all pseudo-labels",
+    "authors": ["Wenjie Zi", "Jun Li", "Hao Chen", "Qingren Jia"],
+    "year": 2025,
+    "venue": "International Journal of Applied Earth Observation and Geoinformation",
+    "short": "JAG",
+    "details": "142, 104674",
+    "doi": "10.1016/j.jag.2025.104674",
+    "type": "journal"
+  },
+  {
+    "title": "Evaluating and enhancing spatial cognition abilities of large language models",
+    "authors": ["Anran Yang", "Cheng Fu", "Qingren Jia", "Weihua Dong", "Mengyu Ma", "Hao Chen", "Fei Yang", "Hui Wu"],
+    "year": 2025,
+    "venue": "International Journal of Geographical Information Science",
+    "short": "IJGIS",
+    "details": "39(9), 2009–2044",
+    "doi": "10.1080/13658816.2025.2490701",
+    "type": "journal"
+  },
+  {
+    "title": "SingleRecon: Reconstructing Building 3-D Models of LoD1 From a Single Off-Nadir Remote Sensing Image",
+    "authors": ["Ruizhe Shao", "Jiangjiang Wu", "Jun Li", "Shuang Peng", "Hao Chen", "Chun Du"],
+    "year": 2024,
+    "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+    "short": "IEEE JSTARS",
+    "details": "17, 19588–19600",
+    "doi": "10.1109/JSTARS.2024.3483843",
+    "type": "journal"
+  },
+  {
+    "title": "SemiJointNet: A Semi-Supervised Building Change Detection Method Based On Joint Learning",
+    "authors": ["Hao Chen", "Chengzhe Sun", "Jun Li", "Chun Du"],
+    "year": 2024,
+    "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+    "short": "IGARSS",
+    "details": "8409–8412",
+    "doi": "10.1109/IGARSS53475.2024.10642595",
+    "type": "conference"
+  },
+  {
+    "title": "SemiRoadExNet: A semi-supervised network for road extraction from remote sensing imagery via adversarial learning",
+    "authors": ["Hao Chen", "Zhenghong Li", "Jiangjiang Wu", "Wei Xiong", "Chun Du"],
+    "year": 2023,
+    "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+    "short": "ISPRS JPRS",
+    "details": "198, 169–183",
+    "doi": "10.1016/j.isprsjprs.2023.03.012",
+    "type": "journal"
+  },
+  {
+    "title": "SegMind: Semisupervised Remote Sensing Image Semantic Segmentation With Masked Image Modeling and Contrastive Learning Method",
+    "authors": ["Zhenghong Li", "Hao Chen", "Jiangjiang Wu", "Jun Li", "Ning Jing"],
+    "year": 2023,
+    "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+    "short": "IEEE TGRS",
+    "details": "61, 1–17",
+    "doi": "10.1109/TGRS.2023.3321041",
+    "type": "journal"
+  },
+  {
+    "title": "KGGen: A Generative Approach for Incipient Knowledge Graph Population",
+    "authors": ["Hao Chen", "Chenwei Zhang", "Jun Li", "Philip S. Yu", "Ning Jing"],
+    "year": 2022,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "short": "IEEE TKDE",
+    "details": "34(5), 2254–2267",
+    "doi": "10.1109/TKDE.2020.3014166",
+    "type": "journal"
+  }
+]
